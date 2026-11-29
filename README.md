@@ -1,4 +1,5 @@
 # Power BI – DAX Calculations and Data Visualization
+<img width="681" height="393" alt="Screenshot 2026-11-29 204201" src="https://github.com/user-attachments/assets/d543130e-9eb5-4dc3-889b-465925706d99" />
 
 
 ## Project Overview
