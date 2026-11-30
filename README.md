@@ -1,6 +1,6 @@
 # Power BI – DAX Calculations and Data Visualization
-<img width="681" height="393" alt="Screenshot 2026-11-29 204201" src="https://github.com/user-attachments/assets/d543130e-9eb5-4dc3-889b-465925706d99" />
 
+<img width="665" height="382" alt="Screenshot 2026-11-30 215924" src="https://github.com/user-attachments/assets/853d01a6-1395-4964-8ce9-a98347715bef" />
 
 ## Project Overview
 This project focuses on analyzing sales performance using **Power BI, DAX Calculations, and Data Visualization**. The main objective is to create calculated columns, measures, establish data model relationships, and develop an interactive sales performance dashboard to gain meaningful business insights.
